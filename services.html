@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Services — Ibnusman Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{ --accent1:#7b2ff7; --accent2:#f107a3; --card:rgba(255,255,255,0.03); }
+    html,body{ margin:0; font-family:"Poppins",sans-serif; background:linear-gradient(120deg,#081028 0%, #071026 70%); color:#eef2ff; min-height:100vh;}
+    .container{ max-width:1100px; margin:24px auto; padding:18px; }
+    nav{ display:flex; justify-content:space-between; padding:10px; border-radius:12px; backdrop-filter:blur(6px); background:rgba(255,255,255,0.02); }
+    nav a{ color:inherit; text-decoration:none; margin-left:12px; font-weight:600; }
+
+    header{ margin-top:18px; display:flex; justify-content:space-between; align-items:center; gap:18px; flex-wrap:wrap; }
+    h1{ margin:0; font-size:1.6rem; }
+    p.lead{ margin:8px 0 0; color:rgba(238,242,255,0.9); max-width:60ch; }
+
+    .services-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; margin-top:22px; }
+    .service{ background:var(--card); padding:18px; border-radius:14px; box-shadow:0 10px 30px rgba(2,6,23,0.6); border:1px solid rgba(255,255,255,0.03); animation:fadeIn .7s ease both; transition:transform .25s; }
+    .service:hover{ transform:translateY(-6px); }
+    .service h3{ margin:6px 0 10px; }
+    .service p{ margin:0; color:rgba(238,242,255,0.9); }
+
+    .btn-cta{ display:inline-block; margin-top:14px; padding:10px 14px; border-radius:12px; font-weight:700; color:white; background:linear-gradient(90deg,var(--accent1),var(--accent2)); text-decoration:none; box-shadow:0 8px 40px rgba(123,47,247,0.16); }
+
+    @keyframes fadeIn { from{opacity:0; transform:translateY(12px);} to{opacity:1; transform:none;} }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <div style="display:flex;align-items:center;gap:12px;">
+        <img src="OOA.jpg" alt="Logo" style="width:44px;height:44px;border-radius:8px;object-fit:cover;">
+        <strong>Ibnusman Studio</strong>
+      </div>
+      <div>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="team.html">Team</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+
+    <header>
+      <div>
+        <h1>Services</h1>
+        <p class="lead">We offer a full production pipeline for product animation — from creative concept to final render. Explore services below and click any item to view typical deliverables and example projects.</p>
+      </div>
+      <a class="btn-cta" href="contact.html">Start a Project</a>
+    </header>
+
+    <section class="services-grid" aria-label="Services list">
+      <article class="service">
+        <h3>Cinematic 3D Product Animation</h3>
+        <p>Camera choreography, artful lighting, and cinematic editing for launch films, hero banners, and social ads. Deliverables: Full HD/4K renders, transparent BG, and motion-ready clips.</p>
+      </article>
+
+      <article class="service">
+        <h3>CGI & Visual Effects</h3>
+        <p>Realistic materials, smoke, fluids, and particle systems for product storytelling. We integrate VFX into both CGI-only and live-action sequences.</p>
+      </article>
+
+      <article class="service">
+        <h3>Motion Tracking & Compositing</h3>
+        <p>Track live footage and composite 3D assets seamlessly. Ideal for product placements, commercials, or branded content blended with live-action shoots.</p>
+      </article>
+
+      <article class="service">
+        <h3>Industrial & Exploded Views</h3>
+        <p>Technical breakdowns and exploded views that clearly communicate assembly, mechanics, and engineering detail — great for manuals and presentations.</p>
+      </article>
+
+      <article class="service">
+        <h3>Cosmetic Product Animation</h3>
+        <p>Soft lighting, skin-like materials, and carefully engineered droplets for cosmetics. Focused on tactile realism and product desirability.</p>
+      </article>
+
+      <article class="service">
+        <h3>Product Design & Visualization</h3>
+        <p>Concept renders, color studies, and photoreal mockups to help teams iterate designs and present polished pitches to stakeholders.</p>
+      </article>
+    </section>
+
+    <footer style="margin-top:28px;color:rgba(238,242,255,0.8);">
+      <p>Questions? <a href="contact.html" style="color:#ffd6f0;text-decoration:underline;">Let's talk scope & pricing</a></p>
+    </footer>
+  </div>
+</body>
+</html>

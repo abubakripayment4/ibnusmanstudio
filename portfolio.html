@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Ibnusman Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{ --accent1:#7b2ff7; --accent2:#f107a3; --card:rgba(255,255,255,0.03); }
+    html,body{ margin:0; font-family:"Poppins",sans-serif; background:linear-gradient(120deg,#071026,#0b1530); color:#eef2ff; min-height:100vh; }
+    .container{ max-width:1200px; margin:18px auto; padding:18px; }
+    nav{ display:flex; justify-content:space-between; align-items:center; padding:10px; border-radius:12px; backdrop-filter:blur(6px); background:rgba(255,255,255,0.02); }
+    nav a{ color:inherit; text-decoration:none; margin-left:12px; font-weight:600; }
+
+    h1{ margin-top:14px; font-size:1.5rem; }
+    .masonry{ column-count:3; column-gap:12px; margin-top:18px; }
+    .card{ display:inline-block; width:100%; margin:0 0 12px; border-radius:12px; overflow:hidden; background:var(--card); border:1px solid rgba(255,255,255,0.03); box-shadow:0 8px 30px rgba(2,6,23,0.6); transition:transform .35s; }
+    .card img, .card video{ width:100%; display:block; height:auto; }
+    .card .meta{ padding:12px; }
+    .card:hover{ transform:translateY(-8px) scale(1.01); }
+    .tag{ display:inline-block; padding:6px 10px; border-radius:999px; font-size:0.8rem; font-weight:700; background:linear-gradient(90deg,var(--accent1),var(--accent2)); color:white; }
+    .desc{ color:rgba(238,242,255,0.9); font-size:0.95rem; margin-top:8px; }
+
+    @media (max-width:1000px){ .masonry{ column-count:2; } }
+    @media (max-width:640px){ .masonry{ column-count:1; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <div style="display:flex;align-items:center;gap:10px;">
+        <img src="OOA.jpg" alt="Ibnusman logo" style="width:44px;height:44px;border-radius:8px;object-fit:cover;">
+        <strong>Ibnusman Studio</strong>
+      </div>
+      <div>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="team.html">Team</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+
+    <main>
+      <h1>Portfolio</h1>
+      <p style="color:rgba(238,242,255,0.9)">A selection of recent work showing a range of material studies, product turntables, and integrated VFX shots. Click each to view detail or request a breakdown.</p>
+
+      <section class="masonry" aria-label="portfolio gallery">
+        <article id="proj1" class="card">
+          <img src="OOA.jpg" alt="OOA Cosmetic product render">
+          <div class="meta">
+            <span class="tag">Cosmetics</span>
+            <h3 style="margin:8px 0 0;">OOA — Cosmetic Launch</h3>
+            <p class="desc">Photoreal bottle render with soft-glow materials, droplet simulations, and product lifecycle reveal. Delivered: 4K hero and cropped 1:1 social cuts.</p>
+          </div>
+        </article>
+
+        <article id="proj2" class="card">
+          <img src="BBH.jpg" alt="BBH Industrial render">
+          <div class="meta">
+            <span class="tag">Industrial</span>
+            <h3 style="margin:8px 0 0;">BBH — Industrial Showcase</h3>
+            <p class="desc">Exploded view, detail callouts, and photoreal surfaces for a technical product brochure and installer video.</p>
+          </div>
+        </article>
+
+        <article id="proj3" class="card">
+          <video controls muted playsinline>
+            <source src="beverage video.mp4" type="video/mp4">
+            Your browser does not support video.
+          </video>
+          <div class="meta">
+            <span class="tag">Commercial</span>
+            <h3 style="margin:8px 0 0;">Beverage Spot</h3>
+            <p class="desc">Motion tracked bottle in live footage with simulated condensation and liquid splash VFX for a 30s ad cut.</p>
+          </div>
+        </article>
+
+        <article id="proj4" class="card">
+          <img src="HHG.jpg" alt="HHG product render">
+          <div class="meta">
+            <span class="tag">Concept</span>
+            <h3 style="margin:8px 0 0;">Concept Renders</h3>
+            <p class="desc">Design exploration renders for new product concepts, color variants, and investor pitch visuals.</p>
+          </div>
+        </article>
+
+      </section>
+
+      <footer style="margin-top:28px;color:rgba(238,242,255,0.8);text-align:center;">
+        <p>Want breakdowns and source files? <a href="contact.html" style="color:#ffd6f0;text-decoration:underline;">Contact us</a> for a project packet and rates.</p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Team — Ibnusman Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600,700&display=swap" rel="stylesheet">
+  <style>
+    html,body{ margin:0; font-family:"Poppins",sans-serif; background:linear-gradient(120deg,#071026,#081b36); color:#eef2ff; min-height:100vh; }
+    .container{ max-width:1000px; margin:20px auto; padding:18px; }
+    nav{ display:flex; justify-content:space-between; align-items:center; padding:8px; background:rgba(255,255,255,0.02); border-radius:10px; backdrop-filter:blur(6px); }
+    nav a{ color:inherit; text-decoration:none; margin-left:10px; font-weight:600; }
+    h1{ margin-top:12px; }
+    .team-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; margin-top:18px; }
+    .member{ background:rgba(255,255,255,0.03); padding:16px; border-radius:12px; box-shadow:0 10px 30px rgba(2,6,23,0.6); border:1px solid rgba(255,255,255,0.03); text-align:center; transition:transform .25s; }
+    .member:hover{ transform:translateY(-6px) scale(1.01); }
+    .avatar{ width:120px; height:120px; border-radius:14px; overflow:hidden; display:inline-block; }
+    .avatar img{ width:100%; height:100%; object-fit:cover; }
+    h3{ margin:10px 0 4px; }
+    p.role{ margin:0 0 8px; color:rgba(238,242,255,0.85); }
+    p.bio{ font-size:0.9rem; color:rgba(238,242,255,0.9); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <div style="display:flex;align-items:center;gap:10px;">
+        <img src="OOA.jpg" alt="logo" style="width:44px;height:44px;border-radius:8px;object-fit:cover;">
+        <strong>Ibnusman Studio</strong>
+      </div>
+      <div>
+        <a href="index.html">Home</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+
+    <main>
+      <h1>Our Team</h1>
+      <p style="color:rgba(238,242,255,0.85)">Small, nimble, and skilled — our team combines design sensibility with technical animation experience.</p>
+
+      <section class="team-grid">
+        <div class="member" aria-labelledby="m1">
+          <div class="avatar"><img src="Abu g.jpg" alt="Abubakri — Lead Animator"></div>
+          <h3 id="m1">Abubakri Usman</h3>
+          <p class="role">Lead Animator</p>
+          <p class="bio">Expert in product choreography, camera work, and motion design. 6+ years producing commercial-grade animations.</p>
+        </div>
+
+        <div class="member" aria-labelledby="m2">
+          <div class="avatar"><img src="DS.jpg" alt="DS — VFX Artist"></div>
+          <h3 id="m2">D.S.</h3>
+          <p class="role">VFX Artist</p>
+          <p class="bio">Specializes in particle systems, fluid sims and compositing to blend CGI with live-action footage.</p>
+        </div>
+
+        <div class="member" aria-labelledby="m3">
+          <div class="avatar"><img src="S3.jpg" alt="Visual Designer"></div>
+          <h3 id="m3">S3</h3>
+          <p class="role">Visual Designer & Editor</p>
+          <p class="bio">Design-first editor focused on color, pacing, and brand-aligned visual storytelling.</p>
+        </div>
+      </section>
+
+      <footer style="margin-top:26px;color:rgba(238,242,255,0.85);text-align:center;">
+        <p>We're open to collaborations and contract work. <a href="contact.html" style="color:#ffd6f0;text-decoration:underline;">Contact us</a> for availability and rates.</p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

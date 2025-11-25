@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ibnusman Studio — Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --glass: rgba(255,255,255,0.08);
+      --card: rgba(255,255,255,0.06);
+      --accent1:#7b2ff7;
+      --accent2:#f107a3;
+      --text: #f4f6fb;
+    }
+
+    /* Animated shifting linear gradient */
+    html,body{
+      height:100%;
+      margin:0;
+      font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      color:var(--text);
+      background: linear-gradient(120deg, #0f172a 0%, #0b1220 40%, #071026 100%);
+      overflow-x:hidden;
+    }
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      background: linear-gradient(45deg, #0f172a, #1a1f3a, #10203a);
+      z-index:-2;
+      animation: gradientShift 18s linear infinite;
+      filter: blur(20px) saturate(110%);
+      opacity:0.95;
+    }
+    @keyframes gradientShift {
+      0%{background-position:0% 50%}
+      50%{background-position:100% 50%}
+      100%{background-position:0% 50%}
+    }
+
+    /* Page layout */
+    .container{ max-width:1200px; margin:0 auto; padding:28px; }
+    nav{ position:sticky; top:12px; z-index:40; backdrop-filter: blur(6px); background:linear-gradient(90deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02)); border-radius:14px; padding:10px 16px; box-shadow: 0 6px 18px rgba(2,6,23,0.6);}
+    .nav-inner{ display:flex; gap:18px; align-items:center; justify-content:space-between; }
+    .brand{ display:flex; gap:12px; align-items:center; }
+    .brand h1{ margin:0; font-size:1.1rem; letter-spacing:0.6px; font-weight:700; color:var(--text);}
+    .nav-links{ display:flex; gap:12px; align-items:center; }
+    .nav-links a{ color:var(--text); text-decoration:none; padding:8px 10px; border-radius:8px; font-weight:500; font-size:0.95rem;}
+    .nav-links a:hover{ transform:translateY(-3px); }
+
+    /* Hero */
+    .hero{ display:flex; gap:28px; align-items:center; padding:54px 0; flex-wrap:wrap; }
+    .hero-left{ flex:1 1 420px; min-width:280px; animation: fadeInUp .9s ease both; }
+    .tag{ display:inline-block; background: linear-gradient(90deg,var(--accent1),var(--accent2)); color:white; padding:6px 12px; border-radius:999px; font-weight:600; font-size:0.85rem; box-shadow:0 6px 20px rgba(123,47,247,0.14); }
+    h2{ margin:18px 0 12px; font-size:2rem; line-height:1.05; }
+    p.lead{ margin:0 0 20px; color:rgba(244,246,251,0.85); max-width:60ch; }
+    .cta{ display:flex; gap:12px; align-items:center; }
+    .btn{
+      padding:12px 18px; border-radius:12px; border:0; cursor:pointer; font-weight:600;
+      background: linear-gradient(90deg,var(--accent1),var(--accent2)); color:white; box-shadow:0 8px 30px rgba(177,64,241,0.18);
+      transition:transform .25s ease, box-shadow .25s ease;
+    }
+    .btn:hover{ transform:translateY(-4px) scale(1.02); box-shadow:0 14px 50px rgba(177,64,241,0.22); }
+
+    /* Hero image card */
+    .hero-right{ width:420px; min-width:260px; display:flex; justify-content:center; align-items:center; animation: float 6s ease-in-out infinite; }
+    .card{
+      width:360px; height:360px; border-radius:18px; overflow:hidden; display:grid; place-items:center;
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+      box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+      border:1px solid rgba(255,255,255,0.04); backdrop-filter: blur(6px);
+    }
+    .card img{ width:100%; height:100%; object-fit:cover; transform:scale(1); transition:transform .6s cubic-bezier(.2,.9,.2,1); }
+    .card img:hover{ transform:scale(1.06) rotate(-.5deg); }
+
+    @keyframes float {
+      0%{transform:translateY(0px)}
+      50%{transform:translateY(-12px)}
+      100%{transform:translateY(0px)}
+    }
+
+    /* Features */
+    .features{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:28px; animation: fadeIn .8s ease both; }
+    .feature{ background:var(--card); padding:18px; border-radius:14px; box-shadow:0 8px 20px rgba(2,6,23,0.6); border:1px solid rgba(255,255,255,0.03); }
+    .feature h3{ margin:6px 0 10px; }
+    .feature p{ margin:0; color:rgba(244,246,251,0.85); font-size:0.95rem; }
+
+    /* Portfolio preview */
+    .portfolio-preview{ margin-top:36px; }
+    .grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; }
+    .thumb{ border-radius:12px; overflow:hidden; position:relative; min-height:160px; background-size:cover; background-position:center; box-shadow:0 8px 30px rgba(2,6,23,0.6); border:1px solid rgba(255,255,255,0.03); }
+    .thumb .overlay{ position:absolute; inset:0; display:flex; flex-direction:column; justify-content:end; padding:12px; background:linear-gradient(180deg, rgba(2,6,23,0.02), rgba(2,6,23,0.6)); backdrop-filter: blur(4px); }
+    .thumb h4{ margin:0; font-size:1rem; }
+    .thumb p{ margin:6px 0 0; font-size:0.85rem; color:rgba(244,246,251,0.9); }
+
+    footer{ margin-top:44px; padding:28px 0 80px; color:rgba(244,246,251,0.7); font-size:0.9rem; text-align:center; }
+
+    /* Animations */
+    @keyframes fadeIn { from{opacity:0; transform:translateY(8px);} to{opacity:1; transform:none;} }
+    @keyframes fadeInUp { from{opacity:0; transform:translateY(16px);} to{opacity:1; transform:none;} }
+
+    /* Responsive */
+    @media (max-width:900px){
+      .features{ grid-template-columns:repeat(2,1fr); }
+      .hero{ padding:36px 0; }
+      .card{ width:320px; height:320px; }
+    }
+    @media (max-width:560px){
+      .features{ grid-template-columns:1fr; }
+      .nav-links{ display:none; }
+      .hero-right{ order: -1; }
+      h2{ font-size:1.6rem; }
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav aria-label="Main navigation">
+      <div class="nav-inner">
+        <div class="brand">
+          <img src="OOA.jpg" alt="Ibnusman Logo" style="width:44px;height:44px;border-radius:8px;object-fit:cover;">
+          <h1>Ibnusman Studio</h1>
+        </div>
+        <div class="nav-links" role="navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="team.html">Team</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-left">
+          <span class="tag">3D · CGI · VFX</span>
+          <h2>Bringing Products to Life with Motion &amp; Storytelling.</h2>
+          <p class="lead">At <strong>Ibnusman Studio</strong> we craft cinematic 3D product animations and visual stories that help brands connect with viewers. From photoreal product spins to immersive brand vignettes — we design motion that converts curiosity into desire.</p>
+          <div class="cta">
+            <a class="btn" href="portfolio.html" aria-label="View portfolio">View Portfolio</a>
+            <a class="btn" href="contact.html" style="background:transparent;border:1px solid rgba(255,255,255,0.08);">Request Quote</a>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="card" role="img" aria-label="Showcase image">
+            <img src="BBH.jpg" alt="Showcase work — product render">
+          </div>
+        </div>
+      </section>
+
+      <section class="features" aria-label="Services summary">
+        <div class="feature">
+          <h3>Cinematic 3D Product Animation</h3>
+          <p>High-fidelity product spins, reveal sequences, and cinematic motion designed for product pages, ads, and launch campaigns.</p>
+        </div>
+        <div class="feature">
+          <h3>CGI & Visual Effects</h3>
+          <p>Photoreal rendering, simulated materials, and VFX integration to create believable storytelling environments around your product.</p>
+        </div>
+        <div class="feature">
+          <h3>Motion Tracking & Compositing</h3>
+          <p>Integrate 3D assets into live footage with accurate tracking, lighting matches, and seamless compositing.</p>
+        </div>
+      </section>
+
+      <section class="portfolio-preview" aria-label="Portfolio preview">
+        <h3 style="margin:18px 0 12px;">Selected Projects</h3>
+        <div class="grid">
+          <a class="thumb" href="portfolio.html#proj1" style="background-image:url('OOA.jpg');">
+            <div class="overlay">
+              <h4>OOA — Cosmetic Launch</h4>
+              <p>Cosmetic bottle reveal with translucent materials and slow-motion droplet animation.</p>
+            </div>
+          </a>
+          <a class="thumb" href="portfolio.html#proj2" style="background-image:url('BBH.jpg');">
+            <div class="overlay">
+              <h4>BBH — Industrial Showcase</h4>
+              <p>Industrial product turntable shot with exploded-views and technical callouts.</p>
+            </div>
+          </a>
+          <a class="thumb" href="portfolio.html#proj3" style="background-image:url('HHG.jpg');">
+            <div class="overlay">
+              <h4>HHG — Beverage Spot</h4>
+              <p>Motion tracked bottle in live action with dynamic foam VFX.</p>
+            </div>
+          </a>
+          <a class="thumb" href="portfolio.html#proj4" style="background-image:linear-gradient(rgba(0,0,0,0.15),rgba(0,0,0,0.25));">
+            <div class="overlay">
+              <h4>Concept Renders</h4>
+              <p>Design visualizations for product ideation and investor pitch decks.</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <footer>
+        <p>© <strong>Ibnusman Studio</strong> — 3D Product Animation & Visual Design</p>
+        <p><a href="https://wa.link/vjl20y" style="color:inherit;text-decoration:underline;">WhatsApp</a> · <a href="https://www.facebook.com/abubakri.usman.562" style="color:inherit;text-decoration:underline;">Facebook</a> · <a href="https://www.tiktok.com/@useribn_usman" style="color:inherit;text-decoration:underline;">TikTok</a></p>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    // Smooth scroll for intra-site links (works when pages are hosted)
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const id = a.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+      });
+    });
+  </script>
+</body>
+</html>

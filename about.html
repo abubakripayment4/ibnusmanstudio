@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Ibnusman Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{ --accent1:#7b2ff7; --accent2:#f107a3; --bg: #071026; --text:#eef2ff; }
+    html,body{ margin:0; font-family:"Poppins",sans-serif; background:linear-gradient(120deg,#071026 0%, #0b1324 60%); color:var(--text); min-height:100%; }
+    body::before{ content:""; position:fixed; inset:0; z-index:-1; background:linear-gradient(45deg,#071026,#0d1b33,#08122a); animation:shift 20s linear infinite; opacity:0.95; filter:blur(18px);}
+    @keyframes shift{ 0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%} }
+
+    .container{ max-width:1100px; margin:28px auto; padding:18px; }
+    nav{ display:flex; justify-content:space-between; align-items:center; padding:12px; border-radius:12px; backdrop-filter:blur(6px); background:rgba(255,255,255,0.02); }
+    nav a{ color:var(--text); text-decoration:none; margin-left:14px; font-weight:600; }
+
+    .hero{ display:flex; gap:22px; align-items:center; margin-top:22px; flex-wrap:wrap; }
+    .bio{ flex:1; animation:fadeIn .8s ease both; }
+    h2{ margin:8px 0 12px; font-size:1.9rem; }
+    p{ margin:10px 0; color:rgba(238,242,255,0.9); line-height:1.5; }
+
+    .mission{ margin-top:18px; display:flex; gap:14px; flex-wrap:wrap; }
+    .mission .card{ flex:1 1 320px; background:rgba(255,255,255,0.03); padding:18px; border-radius:12px; border:1px solid rgba(255,255,255,0.03); box-shadow:0 8px 30px rgba(2,6,23,0.6); animation:fadeIn .8s both; }
+
+    .values{ display:flex; gap:12px; margin-top:18px; flex-wrap:wrap; }
+    .value{ padding:14px; background:rgba(255,255,255,0.02); border-radius:12px; min-width:160px; text-align:center; }
+
+    .portrait{ width:380px; min-width:220px; border-radius:14px; overflow:hidden; box-shadow:0 10px 30px rgba(2,6,23,0.6); border:1px solid rgba(255,255,255,0.03); }
+    .portrait img{ width:100%; height:100%; object-fit:cover; transition:transform .6s ease; }
+    .portrait img:hover{ transform:scale(1.04) rotate(-1deg); }
+
+    footer{ margin-top:36px; text-align:center; color:rgba(238,242,255,0.8); }
+
+    @keyframes fadeIn { from{opacity:0; transform:translateY(10px);} to{opacity:1; transform:none;} }
+    @media (max-width:760px){ .hero{flex-direction:column-reverse;} }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <div style="display:flex;align-items:center;gap:12px;">
+        <img src="OOA.jpg" alt="Logo" style="width:48px;height:48px;border-radius:10px;object-fit:cover;">
+        <strong>Ibnusman Studio</strong>
+      </div>
+      <div>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="team.html">Team</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero">
+        <div class="bio">
+          <h2>Design-focused 3D storytelling</h2>
+          <p>Hi — I'm <strong>Ibnusman</strong>, founder and lead animator at Ibnusman Studio. I specialize in transforming product concepts into motion-driven stories: photoreal product renders, persuasive launch films, and technical animation sequences that explain complex mechanisms in an intuitive visual language.</p>
+
+          <p>Over the years we’ve collaborated with consumer brands, industrial clients, and cosmetic startups — delivering animations that perform on product pages, social ads, and high-end presentation decks. My process blends design, cinematography, and technical mastery to create visuals that look great and communicate clearly.</p>
+
+          <div class="mission">
+            <div class="card">
+              <h4>Mission</h4>
+              <p>To translate product value into motion — creating clear, emotional, and beautiful visual stories that help customers understand and want the product.</p>
+            </div>
+            <div class="card">
+              <h4>Philosophy</h4>
+              <p>We believe simple stories, rendered with craft and scientific care, cut through the noise. Realism is a tool; clarity and emotion are the goal.</p>
+            </div>
+          </div>
+
+          <div class="values" aria-hidden="false">
+            <div class="value"><strong>Craft</strong><div style="font-size:0.85rem;color:rgba(238,242,255,0.8)">Pixel-level attention</div></div>
+            <div class="value"><strong>Speed</strong><div style="font-size:0.85rem;color:rgba(238,242,255,0.8)">Fast iterations</div></div>
+            <div class="value"><strong>Clarity</strong><div style="font-size:0.85rem;color:rgba(238,242,255,0.8)">Design-first thinking</div></div>
+          </div>
+        </div>
+
+        <aside class="portrait" aria-hidden="false">
+          <img src="S3.jpg" alt="Ibnusman portrait or studio work">
+        </aside>
+      </section>
+
+      <section style="margin-top:26px;">
+        <h3 style="margin-bottom:10px;">How we work</h3>
+        <p style="max-width:68ch;color:rgba(238,242,255,0.9)">We start with product photography or CAD assets, build a lighting and shading plan, then produce animated cuts that speak to your audience. Revisions are structured and fast — with clear milestones: concept, blocking, polish, final render & deliverables (video + motion-ready assets).</p>
+      </section>
+
+      <footer>
+        <p>Want to collaborate? <a href="contact.html" style="color:#ffd6f0;text-decoration:underline;">Get in touch</a> — we respond within 48 business hours.</p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
